@@ -8,6 +8,7 @@
 import { useState } from "react";
 import { COURSES } from "./courses";
 import CourseList from "./CourseList";
+import ScheduleSummary from "./ScheduleSummary";
 
 function App() {
   const [selectedCourses, setSelectedCourses] = useState([]);
@@ -37,7 +38,7 @@ function App() {
       <CourseList courses={COURSES} onAddCourse={handleAddCourse} />
 
       <hr />
-      {/* TICKET 2: Render your ScheduleSummary component below this line */}
+      <ScheduleSummary selectedCourses={selectedCourses} />
     </main>
   );
 }
